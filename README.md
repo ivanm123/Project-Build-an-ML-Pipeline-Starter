@@ -1,5 +1,6 @@
 # Build an ML Pipeline for Short-Term Rental Prices in NYC
 **GitHub Repository:** https://github.com/ivanm123/Project-Build-an-ML-Pipeline-Starter
+
 **W&B Project:** https://forge.coreweave.com/wandb/ivanmitkov23-western-governors-university/nyc_airbnb?nw=nwuserivanmitkov23
 
 You are working for a property management company renting rooms and properties for short periods of 
